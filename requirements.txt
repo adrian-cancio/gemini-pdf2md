@@ -1,4 +1,6 @@
 google-generativeai
 python-dotenv
-PyPDF2
+PyMuPDF
+Pillow
+numpy
 tqdm
